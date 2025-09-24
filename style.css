@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: black;
+  background-image: linear-gradient(90deg, #1CB5E0 0%, #000851 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  padding: 10px;
+}
+
+h1{
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-shadow: 0 0 10px #fff;
+}
+
+/* Main container with shadow & rounded corners */
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #1CB5E0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Choices inside container */
+#choices {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.choice{
+  border-radius: 50%;
+  height: 100px;
+  width: 100px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 15px #ff7b00;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.choice img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: flex;
+}
+
+.choice:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #ff9f3f;
+}
+
+#score {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#mScore, #cScore{
+  color: aliceblue;
+  font-size: 1.2rem;
+  text-shadow: 0 0 5px #fff;
+}
+
+#result {
+  text-align: center;
+  font-size: 1.2rem;
+  word-wrap: break-word;
+}
+
+#winner {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+
+#reset {
+  margin-top: 25px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 1rem;
+  background: linear-gradient(90deg, #ff7b00, #ffbb33);
+  color: white;
+  box-shadow: 0 0 10px #ff7b00;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#reset:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ffbb33;
+}
+
+@media (max-width: 600px) {
+  #choices {
+    gap: 15px;
+  }
+
+  .choice {
+    width: 80px;
+    height: 80px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  #score {
+    gap: 20px;
+  }
+
+  #mScore, #cScore {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .choice {
+    width: 60px;
+    height: 60px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  #mScore, #cScore {
+    font-size: 0.9rem;
+  }
+
+  #reset {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+}
